@@ -3,7 +3,7 @@ import java.util.Random;
 
 public class Main {
     public static void main(String[] args) {
-        // System.out.println("hello World from java with love");
+        System.out.println("hello World from java with love");
         // final float PI = 3.14f;
 
         String txt = "FirstText ";
@@ -32,10 +32,10 @@ public class Main {
         String result = sbrandom.toString();
 
         // print
-        // System.out.println(randomNumber);
-        // System.out.println(otp);
-        // System.out.println(result);
-        // System.out.println(generationRandomString(6));
+        System.out.println(randomNumber);
+        System.out.println(otp);
+        System.out.println(result);
+        System.out.println(generationRandomString(6));
     }
 
     public static String generationRandomString(int LenghtOfString) {
